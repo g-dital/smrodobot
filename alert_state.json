@@ -1,7 +1,5 @@
 {
-  "notified_hours": [
-    "2026-12-18T17:00+01:00"
-  ],
+  "notified_hours": [],
   "notified_night_hours": [],
   "last_daily_report": "2026-12-19"
 }
